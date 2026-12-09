@@ -38,3 +38,7 @@ The model, the three parallelism strategies and the ring all-reduce were written
 
 Related reading (not used in this code) / 延伸閱讀（本專案程式未使用）:
 - Karpathy, A. (2025). *nanochat: The best ChatGPT that $100 can buy.* GitHub. https://github.com/karpathy/nanochat
+
+---
+
+© 2026 Han Yu (Heidi) Wang · First published 2026-12-06 · License: CC BY 4.0 (see [LICENSE](LICENSE))
